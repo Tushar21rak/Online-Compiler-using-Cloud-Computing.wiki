@@ -41,7 +41,7 @@ Sanath Gholap <br>
 <br>
 Tushar Rakholiya 
 <br> 
-<a href="mailto:tr56058n@pace.edu">tr56058n@pace.edu</a>
+<a href="mailto:tr56058n@pace.edu">tushar.m.rakholiya@pace.edu</a>
 </td>
 <td align="center" valign="center">
 <img src="https://github.com/sg99356n/OnlineCC/blob/main/wiki_images/Ramesh.jpg" width="180"/>
